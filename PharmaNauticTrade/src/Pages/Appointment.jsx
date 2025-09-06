@@ -136,7 +136,7 @@ const Appointment = () => {
         </div>
 
         <div className="flex-1 border border-[#ADADAD] rounded-lg p-8 py-7 bg-white mx-2 sm:mx-0 mt-[-80px] sm:mt-0">
-          {/* ----- Doc Info : name, degree, experience ----- */}
+          {/* ----- Doc Info : name, degree, HeadQuator ----- */}
           <p className="flex items-center gap-2 text-3xl font-medium text-gray-700">
             {docInfo.name} <img className="w-5" src={assets.verified_icon} alt="Verified" />
           </p>
@@ -144,7 +144,7 @@ const Appointment = () => {
             <p>
               {docInfo.degree} - {docInfo.speciality}
             </p>
-            <button className="py-0.5 px-2 border text-xs rounded-full">{docInfo.experience}</button>
+            <button className="py-0.5 px-2 border text-xs rounded-full">{docInfo.HeadQuator}</button>
           </div>
 
           {/* ----- Doc About ----- */}
@@ -156,7 +156,7 @@ const Appointment = () => {
           </div>
 
           <p className="text-gray-600 font-medium mt-4">
-            Appointment fee: <span className="text-gray-800">{currencySymbol}{docInfo.fees}</span>{' '}
+            Medicine Price : <span className="text-gray-800">{currencySymbol}{docInfo.price}</span>{' '}
           </p>
         </div>
       </div>
@@ -200,7 +200,7 @@ const Appointment = () => {
           className="bg-blue-500 text-white text-sm font-light px-20 py-3 rounded-full my-6"
           disabled={!slotTime}
         >
-          Book an appointment
+          Connect with Seller
         </button>
       </div>
 

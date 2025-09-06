@@ -13,11 +13,15 @@ const Navbar = () => {
         <img onClick={() => navigate('/')} className='w-44 cursor-pointer' src={assets.logo} alt="Logo" />
         <ul className=' hidden md:flex gap-5 font-medium'>
             <li className='py-1 '>
-                <NavLink to="/">Home</NavLink>
+                <NavLink to="/">HOME</NavLink>
                 <hr className=' border-none outline-none h-0.5 bg-blue-500 w-3/5 m-auto hidden' />
             </li>
             <li className='py-1 '>
-                <NavLink to="/doctors">All COMPANIES</NavLink>
+                <NavLink to="/doctors">BRAND MEDICINES</NavLink>
+                <hr className=' border-none outline-none h-0.5 bg-blue-500 w-3/5 m-auto hidden' />
+            </li>
+            <li className='py-1 '>
+                <NavLink to="/all-medicine">All-MEDICINES</NavLink>
                 <hr className=' border-none outline-none h-0.5 bg-blue-500 w-3/5 m-auto hidden' />
             </li>
             <li className='py-1 '>
@@ -54,7 +58,8 @@ const Navbar = () => {
                     <img className='w-7' onClick={()=>setshowMenu(false)} src={assets.cross_icon} alt="" />
                 </div>
                 <ul className='flex flex-col items-center gap-2 mt-5 px-5 text-lg font-medium'>
-                    <NavLink  onClick={()=>setshowMenu(false)} to="/doctors"><p className='px-4 py-2 rounded inline-block'>All COMPANIES</p></NavLink>
+                    <NavLink  onClick={()=>setshowMenu(false)} to="/doctors"><p className='px-4 py-2 rounded inline-block'>BRAND MEDICINES</p></NavLink>
+                    <NavLink  onClick={()=>setshowMenu(false)} to="/all-medicine"><p className='px-4 py-2 rounded inline-block'>All MEDICINES</p></NavLink>
                     <NavLink  onClick={()=>setshowMenu(false)} to="/"><p className='px-4 py-2 rounded inline-block'>Home</p></NavLink>
                     <NavLink  onClick={()=>setshowMenu(false)} to="/about"><p className='px-4 py-2 rounded inline-block'>ABOUT</p></NavLink>
                     <NavLink  onClick={()=>setshowMenu(false)} to="/contact"><p className='px-4 py-2 rounded inline-block'>CONTACT</p></NavLink>
